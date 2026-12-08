@@ -2,3 +2,6 @@ testing 2
 2
 making changes in file to test merge conflict in PR From Base branch
 Base/Target branch
+making changes from head banch
+updating file
+Head/Compare branch
