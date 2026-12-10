@@ -82,7 +82,7 @@ jobs:
 
   deploy-ec2:
     needs: build-and-push
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/docker-ci-cd'
     runs-on: ubuntu-latest
     environment: production
 
