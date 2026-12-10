@@ -2,9 +2,9 @@ name: TaskHub CI/CD to AWS EC2
 
 on:
   push:
-    branches: ["main"]
+    branches: ["docker-ci-cd"]
   pull_request:
-    branches: ["main"]
+    branches: ["docker-ci-cd"]
 
 env:
   REGISTRY: ghcr.io
