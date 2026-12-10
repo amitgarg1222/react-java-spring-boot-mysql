@@ -140,8 +140,8 @@ jobs:
           MYSQL_DATABASE: ${{ vars.MYSQL_DATABASE }}
           MYSQL_USER: ${{ vars.MYSQL_USER }}
           MYSQL_PASSWORD: ${{ secrets.MYSQL_PASSWORD }}
-          DB_USERNAME: ${{ vars.DB_USERNAME }}
-          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+          DB_USERNAME: ${{ vars.MYSQL_USER }}
+          DB_PASSWORD: ${{ secrets.MYSQL_PASSWORD }}
           EC2_PUBLIC_IP: ${{ vars.EC2_PUBLIC_IP }}
           BACKEND_IMAGE: ${{ env.BACKEND_IMAGE }}:latest
           FRONTEND_IMAGE: ${{ env.FRONTEND_IMAGE }}:latest
